@@ -1,0 +1,88 @@
+/* Responsive styles */
+@media (max-width:730px) {
+  .nav-btn {
+    display: block;
+    background-color: #fff;
+    outline: none;
+    padding: 12px;
+    border: 2px solid #463434;
+    border-radius: 8px;
+  }
+
+  .intro {
+    font-size: 35px;
+    line-break: loose;
+    margin-top: 22px;
+  }
+
+  .hero-text {
+    display: flexbox;
+    text-align: center;
+  }
+
+  .hero-text p {
+    font-size: 16px;
+  }
+
+  .container {
+    display: grid;
+    grid-template-areas:
+      "img";
+    margin-top: 28px;
+  }
+
+  .portfolio-img {
+    grid-area: img;
+    width: 80%;
+    justify-self: center;
+    border: 3px solid rgb(59, 55, 55);
+    border-radius: 50%;
+  }
+
+  .resume-btn {
+    padding: 12px 22px;
+    border: none;
+    width: 80%;
+    border-radius: 12px;
+    color: black;
+    background-color: gray;
+    cursor: pointer;
+  }
+
+  .resume-btn:hover {
+    background-color: #463434;
+    color: #fff;
+  }
+
+  .post-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .work-img {
+    width: 100%;
+    border-radius: 6%;
+  }
+
+  .posts .label {
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    margin: 32px 22px;
+  }
+
+  .footer {
+    display: flex;
+    padding: 22px 28px;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .footer img {
+    width: 30px;
+  }
+}
